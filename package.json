@@ -1,0 +1,7 @@
+{
+  "name": "instasave",
+  "version": "1.0.0",
+  "private": true,
+  "description": "InstaSave direct media downloader starter",
+  "engines": { "node": ">=20" }
+}

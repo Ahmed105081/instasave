@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>InstaSave — Media Downloader</title>
+  <meta name="description" content="A clean tool for downloading media you own or have permission to save.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="InstaSave home"><span class="brand-mark">I</span> InstaSave</a>
+    <span class="top-pill">FREE TOOL</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> SIMPLE · FAST · PRIVATE</div>
+      <h1>Save what<br><span>you love.</span></h1>
+      <p class="intro">A simple media saver for content you created or have permission to download.</p>
+
+      <section class="download-card" aria-label="Media download form">
+        <label for="mediaUrl">Direct media URL</label>
+        <div class="input-wrap">
+          <input id="mediaUrl" type="url" placeholder="Paste a direct image or video URL…" autocomplete="url">
+          <button id="pasteBtn" class="paste-btn" type="button">Paste</button>
+        </div>
+        <button id="downloadBtn" class="download-btn" type="button">
+          <span id="buttonText">Download media</span><span aria-hidden="true">↗</span>
+        </button>
+        <p class="hint">Use a direct media-file URL from a source you’re authorized to access. Instagram post links are not resolved automatically in this starter.</p>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </section>
+      <div class="trust-row"><span>✓ No account login</span><span>✓ No password collection</span><span>✓ Mobile friendly</span></div>
+    </section>
+
+    <section class="tools">
+      <h2>What you can save</h2>
+      <p class="section-copy">The interface is ready for your approved media provider integration.</p>
+      <div class="tool-grid">
+        <article class="tool"><span class="tool-icon">▶</span><b>Reels & videos</b><small>Direct video files</small></article>
+        <article class="tool"><span class="tool-icon">▧</span><b>Photos & posts</b><small>Direct image files</small></article>
+        <article class="tool"><span class="tool-icon">◉</span><b>Stories</b><small>Only where access is authorized</small></article>
+        <article class="tool"><span class="tool-icon">◎</span><b>Profile pictures</b><small>Public or authorized media URLs</small></article>
+      </div>
+    </section>
+
+    <section class="notice">
+      <b>Respect creators and privacy.</b>
+      <p>Only save media you own or have permission to download. InstaSave does not access private accounts, bypass login restrictions, or remove watermarks. Instagram permalink-to-file resolution requires an authorized API/provider integration; it is not included here.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> InstaSave. Independent project; not affiliated with Instagram or Meta.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
